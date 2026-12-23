@@ -1,0 +1,18 @@
+# Python 3.11, GPU RTX 50xx: torch ставится со сборкой CUDA 12.8
+# pip install torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+torchaudio==2.8.0
+transformers==4.57.1
+datasets==4.5.0
+soundfile==0.14.0
+librosa==0.11.0
+panns-inference==0.1.1
+torchlibrosa==0.1.0
+av==18.1.1
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+matplotlib==3.11.2
+requests==2.34.2
+tqdm==4.70.1
+pillow==13.0.0
